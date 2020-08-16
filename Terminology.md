@@ -1,5 +1,6 @@
-## WTF is...
+## WTF is:
 
 ### WTF
+What The Fuck (just so we can be clear about that.) Also occasionally Why The Fuck. 
 
 ### Shadow DOM
