@@ -6,3 +6,4 @@ A component lover's quest to understand WTF he hasn't used web components yet.
 * [[Terminology|terminology]]
 * [[WTFs|wtfs]]
 * [[Approaches|approaches]]
+* [[Resources|resources]]
