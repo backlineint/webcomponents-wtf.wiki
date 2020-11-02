@@ -4,10 +4,10 @@ There is however, one component related technology that has eluded me: web compo
 
 This session recounts the highs, lows, and surprises of my experience as a newcomer to web components, including:
 
-● Key technologies including custom elements and the shadow DOM
-● Creating web components using the core API
-● Creating web components with the help of a library
-● Styling web components
-● Application state and web components
-● Using web components with frameworks like Angular, Vue and React
-● My newfound and slightly more educated outlook on web components
+* Key technologies including custom elements and the shadow DOM
+* Creating web components using the core API
+* Creating web components with the help of a library
+* Styling web components
+* Application state and web components
+* Using web components with frameworks like Angular, Vue and React
+* My newfound and slightly more educated outlook on web components
