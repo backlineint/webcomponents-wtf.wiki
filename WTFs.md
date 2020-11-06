@@ -8,5 +8,7 @@
 ## WTF is the right way to apply global styles to Web Components?
 [CSS shadow parts](https://meowni.ca/posts/part-theme-explainer/) proposal? CSS custom properties in specific cases.
 * :host and ::slotted styles can be overiden by styles outside of the shadow tree
+* Inheritance / custom properties for theming.
+* CSS Variables / Custom Properties for Styling a Specific Instance of a component 
 
 ## WTF is the right way to manage application state?
