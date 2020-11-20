@@ -1,6 +1,12 @@
 ## Just JS (Buildless)
 * Autonomous custom elements vs built in custom elements (from here: https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)
 
+Pros:
+* Browser native
+
+Cons:
+* Build tools are actually kind of awesome.
+
 ## [Stencil](https://stenciljs.com/)
 
 ## [Polymer](https://polymer-project.org/)
