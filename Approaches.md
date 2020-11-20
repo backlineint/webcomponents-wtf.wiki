@@ -1,4 +1,5 @@
-## Just JS
+## Just JS (Buildless)
+* Autonomous custom elements vs built in custom elements (from here: https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)
 
 ## [Stencil](https://stenciljs.com/)
 
