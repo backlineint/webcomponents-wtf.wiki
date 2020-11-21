@@ -1,3 +1,8 @@
+## Passing an array or object to a component
+* JSON Stringify
+* use JS to set properties on an element.
+* Events / Event bus?
+
 ## Scoping Styles to a component
 * :host selector
 * Scoped shadow DOM styles can affect
