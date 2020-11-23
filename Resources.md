@@ -3,6 +3,10 @@ General:
 * [Custom Elements in the Wild](https://wild.open-wc.org/)
 * Phase 2 ([Site](https://www.phase2technology.com/) / [Storybook](https://www.phase2technology.com/themes/custom/particle/dist/storybook-static/))
 * [Handling data with Web Components](https://itnext.io/handling-data-with-web-components-9e7e4a452e6e)
+* [Generic Components](https://genericcomponents.netlify.app/index.html)
+
+Shadow DOM:
+* [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 
 Polymer:
 * [Lit Element Guide](https://lit-element.polymer-project.org/guide)
