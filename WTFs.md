@@ -5,10 +5,12 @@
 
 ## Scoping Styles to a component
 * :host selector
-* Scoped shadow DOM styles can affect
-** the shadow tree (the rendered template - regular tags/selectors inside the component) 
-** the component itself (:host selector)
-** children (slotted components - ::slotted(p))
+Scoped shadow DOM styles can affect:
+* the shadow tree (the rendered template - regular tags/selectors inside the component) 
+* the component itself (:host selector)
+* children (slotted components - ::slotted(p))
+
+* You could also just not use the shadow dom at all, but still use features of web components
 
 ## WTF is the right way to apply global styles to Web Components?
 [CSS shadow parts](https://meowni.ca/posts/part-theme-explainer/) proposal? CSS custom properties in specific cases.
