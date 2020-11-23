@@ -8,6 +8,9 @@ General:
 Shadow DOM:
 * [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 
+Styling:
+* [Styling Web Components using a shared Stylesheet](https://www.smashingmagazine.com/2016/12/styling-web-components-using-a-shared-style-sheet/)
+
 Polymer:
 * [Lit Element Guide](https://lit-element.polymer-project.org/guide)
 * [Lit HTML Guide](https://lit-html.polymer-project.org/)
