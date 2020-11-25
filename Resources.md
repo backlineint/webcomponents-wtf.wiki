@@ -5,6 +5,9 @@ General:
 * [Handling data with Web Components](https://itnext.io/handling-data-with-web-components-9e7e4a452e6e)
 * [Generic Components](https://genericcomponents.netlify.app/index.html)
 
+Design Systems:
+* [Patternfly Elements](https://patternfly.github.io/patternfly-elements/getting-started/)
+
 Shadow DOM:
 * [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 
