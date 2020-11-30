@@ -4,6 +4,7 @@ General:
 * Phase 2 ([Site](https://www.phase2technology.com/) / [Storybook](https://www.phase2technology.com/themes/custom/particle/dist/storybook-static/))
 * [Handling data with Web Components](https://itnext.io/handling-data-with-web-components-9e7e4a452e6e)
 * [Generic Components](https://genericcomponents.netlify.app/index.html)
+* [Why I don't use Web Components](https://dev.to/richharris/why-i-don-t-use-web-components-2cia)
 
 Design Systems:
 * [Patternfly Elements](https://patternfly.github.io/patternfly-elements/getting-started/)
