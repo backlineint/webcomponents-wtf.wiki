@@ -19,3 +19,8 @@ Scoped shadow DOM styles can affect:
 * CSS Variables / Custom Properties for Styling a Specific Instance of a component 
 
 ## WTF is the right way to manage application state?
+
+## Using Web Components with Frameworks
+
+### React
+* How to handle slots? Could use children to render as slots
