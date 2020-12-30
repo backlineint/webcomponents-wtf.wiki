@@ -24,3 +24,4 @@ Scoped shadow DOM styles can affect:
 
 ### React
 * How to handle slots? Could use children to render as slots
+* Requires a wrapping component to pass data (which must be strings) and handle events via refs.
