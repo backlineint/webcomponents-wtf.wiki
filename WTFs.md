@@ -16,7 +16,8 @@ Scoped shadow DOM styles can affect:
 [CSS shadow parts](https://meowni.ca/posts/part-theme-explainer/) proposal? CSS custom properties in specific cases.
 * :host and ::slotted styles can be overiden by styles outside of the shadow tree
 * Inheritance / custom properties for theming.
-* CSS Variables / Custom Properties for Styling a Specific Instance of a component 
+* CSS Variables / Custom Properties for Styling a Specific Instance of a component
+* [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
 
 ## WTF is the right way to manage application state?
 
