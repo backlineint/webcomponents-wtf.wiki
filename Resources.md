@@ -8,6 +8,7 @@ General:
 * [Web components in Markdown](https://www.builtwith.coffee/blog-posts/2021/02/web-components-in-markdown)
 * [Dave Rupert Twitter Thread](https://twitter.com/davatron5000/status/1367569312416940032)
 * [Shop Talk Show - Styling web components](https://shoptalkshow.com/451/)
+* [How Web Components are used at Github and Sales Force](https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/)
 
 Design Systems:
 * [Patternfly Elements](https://patternfly.github.io/patternfly-elements/getting-started/)
