@@ -9,6 +9,7 @@ General:
 * [Dave Rupert Twitter Thread](https://twitter.com/davatron5000/status/1367569312416940032)
 * [Shop Talk Show - Styling web components](https://shoptalkshow.com/451/)
 * [How Web Components are used at Github and Sales Force](https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/)
+* Web Components and MDX
 
 Tutorials:
 * [Web components crash course](https://www.youtube.com/watch?v=PCWaFLy3VUo)
