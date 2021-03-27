@@ -10,6 +10,11 @@ General:
 * [Shop Talk Show - Styling web components](https://shoptalkshow.com/451/)
 * [How Web Components are used at Github and Sales Force](https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/)
 
+Tutorials:
+* [Web components crash course](https://www.youtube.com/watch?v=PCWaFLy3VUo)
+* [An introduction to Web Components](https://css-tricks.com/an-introduction-to-web-components/)
+* [Web components tutorial for beginners](https://www.robinwieruch.de/web-components-tutorial)
+
 Design Systems:
 * [Patternfly Elements](https://patternfly.github.io/patternfly-elements/getting-started/)
 
