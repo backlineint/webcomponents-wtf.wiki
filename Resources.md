@@ -25,6 +25,7 @@ Shadow DOM:
 Styling:
 * [Styling Web Components using a shared Stylesheet](https://www.smashingmagazine.com/2016/12/styling-web-components-using-a-shared-style-sheet/)
 
-Polymer:
+Lit:
 * [Lit Element Guide](https://lit-element.polymer-project.org/guide)
 * [Lit HTML Guide](https://lit-html.polymer-project.org/)
+* [Awesome lit-html](https://github.com/web-padawan/awesome-lit-html)
