@@ -18,6 +18,7 @@ Tutorials:
 
 Design Systems:
 * [Patternfly Elements](https://patternfly.github.io/patternfly-elements/getting-started/)
+* [Lion](https://lion-web.netlify.app/)
 
 Shadow DOM:
 * [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
