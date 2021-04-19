@@ -15,6 +15,7 @@ Tutorials:
 * [Web components crash course](https://www.youtube.com/watch?v=PCWaFLy3VUo)
 * [An introduction to Web Components](https://css-tricks.com/an-introduction-to-web-components/)
 * [Web components tutorial for beginners](https://www.robinwieruch.de/web-components-tutorial)
+* [Web components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
 
 Design Systems:
 * [Patternfly Elements](https://patternfly.github.io/patternfly-elements/getting-started/)
